@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Di’Vino Pizzerie</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!--  NAVBAR -->
+<nav class="navbar">
+  <div class="logo">Di’Vino</div>
+  <div class="nav-links">
+    <a href="#menu">Meniu</a>
+    <a href="#about">Despre</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-content">
+    <h1>Di’Vino Pizzerie & Fast Food</h1>
+    <p>Cele mai bune pizza și preparate rapide din zonă</p>
+    <p class="hero-sub">Livrare • Ridicare • Servire la locație</p>
+    <a href="#menu" class="btn">Vezi meniul</a>
+  </div>
+</header>
+
+<!-- MENU -->
+<section id="menu" class="menu-section">
+  <h2>Meniul nostru</h2>
+
+  <!-- Tabs -->
+  <div class="menu-tabs">
+    <button class="active" onclick="showMenu('pizza')">🍕 Pizza</button>
+    <button onclick="showMenu('fast')">🍔 Fast Food</button>
+    <button onclick="showMenu('dessert')">🍰 Desert</button>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="menu-content">
+
+    <!-- Pizza -->
+    <div id="pizza" class="menu active">
+      <div class="card">
+        <h3>Diavola <span>30 RON</span></h3>
+        <p>mozzarella, salam picant</p>
+      </div>
+
+      <div class="card">
+        <h3>Quattro Formaggi <span>30 RON</span></h3>
+        <p>mozzarella, gorgonzola, brie</p>
+      </div>
+    </div>
+
+    <!-- Fast Food -->
+    <div id="fast" class="menu">
+      <div class="card">
+        <h3>Shaorma Lipie <span>25 RON</span></h3>
+        <p>pui, cartofi, sos</p>
+      </div>
+
+      <div class="card">
+        <h3>Hot Dog <span>15 RON</span></h3>
+        <p>crenvurști, ketchup, muștar</p>
+      </div>
+    </div>
+
+    <!-- Dessert -->
+    <div id="dessert" class="menu">
+      <div class="card">
+        <h3>Papanași Di’Vino <span>20 RON</span></h3>
+        <p>ciocolată, fructe de pădure</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- RECOMANDĂRI -->
+<section class="featured">
+  <h2>Recomandările noastre</h2>
+
+  <div class="featured-grid">
+    <div class="card highlight">
+      <h3>Carnivore <span>30 RON</span></h3>
+      <p>mozzarella, bacon, salam</p>
+    </div>
+
+    <div class="card highlight">
+      <h3>Crispy Burger <span>28 RON</span></h3>
+      <p>pui crispy, cheddar</p>
+    </div>
+
+    <div class="card highlight">
+      <h3>Papanași <span>20 RON</span></h3>
+      <p>desert tradițional</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <h2>Despre noi</h2>
+  <p>
+    La Di’Vino oferim pizza proaspătă și preparate rapide,
+    folosind ingrediente de calitate și rețete gustoase.
+  </p>
+</section>
+
+<!-- MAP -->
+
+
+
+<div class="map-container">
+  <h3>Locația noastră</h3>
+   <iframe 
+   src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d5386.244959854464!2d22.841419!3d47.5459449!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4747fd005ff365e3%3A0x3dcc638af3f135f3!2zRGnigJlWaW5v!5e0!3m2!1shu!2sro!4v1775659662400!5m2!1shu!2sro" 
+   width="600" 
+   height="450" 
+   style="border:0;" 
+   allowfullscreen="" 
+   loading="lazy" 
+   referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</div>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+
+  <p><strong>Adresă:</strong> Principala 288, Beltiug</p>
+  <p><strong>Telefon:</strong> 0775 528 135</p>
+  <p><strong>Program:</strong> Deschis până la 21:00</p>
+
+  <!-- később ide jöhet Google Maps -->
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 Di’Vino Pizzerie</p>
+</footer>
+
+<!-- JS -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
